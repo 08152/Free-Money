@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f0f2f5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.box{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    width:300px;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    margin-top:15px;
+    padding:10px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2>ShopX Login</h2>
+
+    <input id="user" placeholder="Benutzername">
+    <input id="pass" type="password" placeholder="Passwort">
+
+    <button onclick="login()">Anmelden</button>
+</div>
+
+<script>
+function login(){
+    localStorage.setItem("loggedIn","true");
+    location.href="1.html";
+}
+</script>
+
+</body>
+</html>
